@@ -1,7 +1,13 @@
 from fastapi import FastAPI
+from app.config import settings
+import logging
+
+logger = logging.getLogger(__name__)
+logger.setLevel(settings.LOG_LEVEL)
 
 app = FastAPI()
 
 @app.get("/")
-def read_root():
-    return {"message": "Passtore backend is running correctly"}
+def root():
+    logger.info("Root path accessed")
+    return {"message": f"Passtore backend is running in {settings.APP_ENV} mode"}
