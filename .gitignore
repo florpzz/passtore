@@ -1,12 +1,16 @@
 # Python
 __pycache__/
 *.py[cod]
-*.env
-.env
+*.pyo
+*.pyd
+.env     
 
-# Virtual env
+# Virtual environment
 venv/
-.env/
+
+# Alembic cache files 
+alembic/versions/*.pyc
+alembic/versions/__pycache__/
 
 # Node
 node_modules/
@@ -17,6 +21,9 @@ build/
 .DS_Store
 Thumbs.db
 
-# IDEs
+# IDEs/editors
 .vscode/
 .idea/
+
+# Logs
+*.log
